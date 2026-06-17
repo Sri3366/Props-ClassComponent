@@ -1,0 +1,45 @@
+.card {
+  width: 350px;
+  margin: 20px auto;
+  padding: 25px;
+  border-radius: 15px;
+
+  background: linear-gradient(
+    135deg,
+    #1e293b,
+    #0f172a
+  );
+
+  color: white;
+  text-align: center;
+
+  box-shadow:
+    0 8px 20px rgba(0, 0, 0, 0.3);
+
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow:
+    0 12px 25px rgba(0, 255, 255, 0.4);
+}
+
+.card h1 {
+  font-size: 22px;
+  margin: 12px 0;
+  letter-spacing: 2px;
+  font-family: Arial, sans-serif;
+}
+
+.card h1:first-child {
+  color: cyan;
+}
+
+.card h1:nth-child(2) {
+  color: #facc15;
+}
+
+.card h1:nth-child(3) {
+  color: #22c55e;
+}
